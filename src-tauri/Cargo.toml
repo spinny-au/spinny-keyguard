@@ -1,0 +1,37 @@
+[package]
+name = "spinny-keyguard"
+version = "0.1.0"
+description = "Local-first secrets manager for Spinny"
+authors = ["Spinny AU"]
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "spinny_keyguard_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+aes-gcm = "0.10"
+argon2 = "0.5"
+axum = { version = "0.7", features = ["ws"] }
+base64 = "0.22"
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+mdns-sd = "0.11"
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-store = "2"
+thiserror = "1"
+tokio = { version = "1", features = ["full"] }
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+uuid = { version = "1", features = ["serde", "v4"] }
+zeroize = "1"

@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0b0d12;
+  color: #edf0f7;
+}
+
+body { margin: 0; min-height: 100vh; background: #0b0d12; }
+button, input { font: inherit; }
+
+.kg-shell { display: grid; grid-template-columns: 236px 1fr; min-height: 100vh; }
+.kg-sidebar { border-right: 1px solid #242833; background: #0f1117; padding: 18px; }
+.kg-brand { display: flex; gap: 12px; align-items: center; margin-bottom: 28px; }
+.kg-mark { width: 36px; height: 36px; border-radius: 8px; display: grid; place-items: center; background: #edf0f7; color: #0b0d12; font-weight: 800; }
+.kg-title { font-weight: 750; }
+.kg-subtitle, .kg-kicker, .kg-row-meta, .kg-empty { color: #8d96a8; font-size: 12px; }
+.kg-nav { display: grid; gap: 6px; }
+.kg-nav-btn { display: flex; align-items: center; gap: 10px; color: #b9c0d0; background: transparent; border: 1px solid transparent; padding: 9px 10px; border-radius: 7px; cursor: pointer; }
+.kg-nav-btn.active, .kg-nav-btn:hover { background: #171a22; border-color: #242833; color: #edf0f7; }
+.kg-main { padding: 22px 26px; }
+.kg-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.kg-header h1 { font-size: 24px; margin: 2px 0 0; }
+.kg-status { border: 1px solid #26372f; color: #51d88a; background: rgba(81,216,138,.1); padding: 5px 10px; border-radius: 6px; font-size: 12px; font-weight: 700; }
+.kg-section { max-width: 960px; }
+.kg-toolbar { display: flex; gap: 10px; margin-bottom: 12px; }
+.kg-input { flex: 1; background: #111318; border: 1px solid #242833; color: #edf0f7; border-radius: 7px; padding: 10px 12px; outline: none; }
+.kg-primary { background: #edf0f7; color: #0b0d12; border: 0; border-radius: 7px; padding: 0 14px; font-weight: 750; cursor: pointer; }
+.kg-list { display: grid; gap: 8px; }
+.kg-row { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; background: #111318; border: 1px solid #242833; border-radius: 8px; padding: 12px 14px; }
+.kg-row-title { font-weight: 700; margin-bottom: 3px; }
+.kg-row code { color: #cbd5e1; background: #0b0d12; border: 1px solid #242833; border-radius: 5px; padding: 4px 7px; }
+.kg-pill { color: #51d88a; background: rgba(81,216,138,.1); border: 1px solid rgba(81,216,138,.22); border-radius: 5px; padding: 3px 7px; font-size: 11px; font-weight: 700; }
+.kg-empty { border: 1px solid #242833; background: #111318; border-radius: 8px; padding: 18px; }
